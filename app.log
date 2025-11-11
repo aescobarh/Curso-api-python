@@ -1,0 +1,13 @@
+2025-11-11 17:13:47,360 [INFO] App started successfully
+2025-11-11 17:14:59,140 [INFO] App started successfully
+2025-11-11 17:25:31,335 [INFO] App started successfully
+2025-11-11 17:25:31,335 [INFO] App started successfully
+2025-11-11 17:26:25,615 [INFO] App started successfully
+2025-11-11 17:26:25,616 [INFO] App started successfully
+2025-11-11 17:30:51,494 [INFO] App started successfully
+2025-11-11 17:30:51,495 [INFO] App started successfully
+2025-11-11 17:32:05,936 [INFO] User created: Alice@example.cl
+2025-11-11 17:34:09,113 [INFO] User created: Juan@example.com
+2025-11-11 17:35:36,390 [INFO] User created: peter@example.com
+2025-11-11 17:44:03,141 [WARNING] Attempt to create duplicated email: peter@example.com
+2025-11-11 17:48:09,094 [INFO] User created: James@example.com
